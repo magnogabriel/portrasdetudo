@@ -1,0 +1,10 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Autorização TikTok - Por Trás de Tudo</title><style>body{font-family:system-ui,-apple-system,Segoe UI,sans-serif;max-width:760px;margin:0 auto;padding:32px 20px;line-height:1.6;color:#1b1b1b;background:#faf8f4}h1{font-size:1.8rem}h2{font-size:1.15rem;margin-top:1.8em}a{color:#b5442a}header{display:flex;gap:14px;align-items:center;margin-bottom:8px}header img{width:56px;height:56px;border-radius:12px}footer{margin-top:3em;font-size:.85rem;color:#666}code{background:#eee;padding:2px 6px;border-radius:4px}</style></head><body><header><img src="../logo.png" alt=""><strong>Por Trás de Tudo</strong></header>
+<h1>Autorização do TikTok</h1>
+<div id="r">Lendo a resposta do TikTok…</div>
+<script>
+var p=new URLSearchParams(location.search),c=p.get("code"),e=p.get("error"),r=document.getElementById("r");
+if(c){r.innerHTML='<p>Autorizado. Copie o código abaixo e cole no servidor com:</p><p><code>python -m fabrica.tiktok codigo CODIGO</code></p><textarea id="t" rows="4" style="width:100%" readonly></textarea><p><button onclick="navigator.clipboard.writeText(document.getElementById(\'t\').value)">Copiar código</button></p><p>O código vale poucos minutos.</p>';document.getElementById("t").value=c;}
+else if(e){r.textContent="O TikTok não autorizou: "+e+" "+(p.get("error_description")||"");}
+else{r.textContent="Esta página recebe a autorização do TikTok para o canal Por Trás de Tudo.";}
+</script>
+<footer>Por Trás de Tudo · Divinópolis, MG, Brasil · contato pelas mensagens diretas do canal no YouTube, Instagram ou TikTok.</footer></body></html>
